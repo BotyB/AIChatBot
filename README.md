@@ -354,9 +354,9 @@ The project is using **TanDev's** Flasher and Text-to-Speech backend so all cred
 
 All credits for AI backend and conversational engine go to:  
 
-https://xiaozhi.me/login?redirect=/console/agents
+[https://xiaozhi.me/login?redirect=/console/agents](https://xiaozhi.me)
 
-https://tandev.click
+[https://tandev.click](https://www.tandev.xyz)
 
 This project integrates the API but does not claim ownership of the service. All services and credits regarding AI Agents go to Xiaozhi AI Team, DeepSeek AI Team.
 
@@ -372,7 +372,7 @@ Users must:
 
 # How to Flash the ESP32
 
-You need to visit: https://tandev.click and flash the ESP32-S3 with the "Chatbot" firmware so the backend will be connected
+You need to visit: [https://tandev.click](https://www.tandev.xyz) and flash the ESP32-S3 with the "Chatbot" firmware so the backend will be connected
 
 1. Connect ESP32-S3 via USB.
 2. Select correct S3 version of the flasher
